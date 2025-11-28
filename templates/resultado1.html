@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultado Ejercicio 1</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+
+    <h1>Resultado de la Compra</h1>
+
+    <div class="resultado">
+        <p><strong>Nombre:</strong> {{ nombre }}</p>
+        <p><strong>Total sin descuento:</strong> ${{ total_sin_descuento }}</p>
+        <p><strong>Total a pagar:</strong> ${{ total_con_descuento }}</p>
+    </div>
+
+    <a class="boton" href="/">Volver al menú</a>
+
+</body>
+</html>
